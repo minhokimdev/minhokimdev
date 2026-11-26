@@ -6,41 +6,42 @@
   <img src="https://readme-typing-svg.demolab.com/?lines=Minho%27s+GitHub;Backend+developer+in+progress;Enjoy+my+repo!&font=Fira%20Code&center=true&width=550&height=60&duration=1800&pause=800&color=9370DB">
 </div>
 
-<h2>🙋🏻‍♂️ About me</h2>
-<blockquote>
-I am passionate about brainstorming diverse ideas and bringing them to life through hands-on implementation. I have experience transforming concepts into tangible services through collaborative teamwork, and I am committed to growing into a backend developer who designs stable and efficient systems.
-</blockquote>
+<h2 align="center">🙋🏻‍♂️ About me</h2>
 
-<br></br>
+<p align="center">
+  I am passionate about brainstorming diverse ideas and bringing them to life through hands-on implementation. 
+  I have experience transforming concepts into tangible services through collaborative teamwork, 
+  and I am committed to growing into a backend developer who designs stable and efficient systems.
+</p>
 
-<h2> 🛠 Tech Stack</h2>
-<h3> Language</h3>
-<p>
+<br>
+
+<h2 align="center">🛠 Tech Stack</h2>
+
+<h3 align="center">Language</h3>
+<p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=java,python" />
   </a>
 </p>
-<p>
-  <h3> Framework & Library</h3>
+
+<h3 align="center">Framework & Library</h3>
+<p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=spring" />
   </a>
 </p>
-<h3> Database </h3>
-<p>
+
+<h3 align="center">Database</h3>
+<p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=mysql,postgres" />
   </a>
 </p>
 
-<h3> Infra & DevOps </h3>
-<p>
+<h3 align="center">Infra & DevOps</h3>
+<p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=aws,netlify,vercel,docker" />
   </a>
 </p>
-
-
-
-
-
